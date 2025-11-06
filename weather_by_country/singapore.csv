@@ -1,0 +1,7 @@
+Port,Country,Latitude,Longitude,Temperature (°C),Weather,Wind (m/s),Safety Status,Updated_At
+Bukit Merah Estate,Singapore,1.2833,103.8167,29.7,Scattered clouds,2.34,✅ Safe,2025-08-23 16:58:56
+Changi,Singapore,1.3167,104.0,29.47,Scattered clouds,2.74,✅ Safe,2025-08-23 16:58:58
+Jurong/Singapore,Singapore,1.3333,103.7,29.8,Broken clouds,2.11,✅ Safe,2025-08-23 16:58:59
+PASIR PANJANG Terminal,Singapore,1.2833,103.7667,28.4,Scattered clouds,2.14,✅ Safe,2025-08-23 16:59:00
+Pulau Ayer Chawan,Singapore,1.2667,103.7,28.39,Scattered clouds,1.92,✅ Safe,2025-08-23 16:59:02
+Tuas,Singapore,1.3167,103.65,29.85,Broken clouds,1.88,✅ Safe,2025-08-23 16:59:04

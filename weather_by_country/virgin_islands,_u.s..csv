@@ -1,0 +1,6 @@
+Port,Country,Latitude,Longitude,Temperature (°C),Weather,Wind (m/s),Safety Status,Updated_At
+"Christiansted, Saint Croix","Virgin Islands, U.S.",17.75,-64.75,28.64,Overcast clouds,3.47,✅ Safe,2025-08-23 18:28:02
+"Cruz Bay, Saint John","Virgin Islands, U.S.",18.3333,-64.8,28.86,Overcast clouds,3.21,✅ Safe,2025-08-23 18:28:03
+Saint Thomas,"Virgin Islands, U.S.",18.35,-64.9333,28.75,Light rain,3.07,✅ Safe,2025-08-23 18:28:05
+"Charlotte Amalie, Saint Thomas","Virgin Islands, U.S.",18.3419004,-64.9307007,28.75,Light rain,3.07,✅ Safe,2025-08-23 18:28:07
+Limetree Bay,"Virgin Islands, U.S.",17.6908086,-64.7493118,28.82,Overcast clouds,3.63,✅ Safe,2025-08-23 18:28:09

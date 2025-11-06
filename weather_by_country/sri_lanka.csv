@@ -1,0 +1,7 @@
+Port,Country,Latitude,Longitude,Temperature (°C),Weather,Wind (m/s),Safety Status,Updated_At
+Colombo,Sri Lanka,6.9167,79.85,27.0,Overcast clouds,4.45,✅ Safe,2025-08-23 16:48:05
+Hambantota,Sri Lanka,6.1167,81.1167,29.1,Broken clouds,10.76,⚡ Dangerous,2025-08-23 16:48:06
+Koggala,Sri Lanka,5.9833,80.3333,27.72,Broken clouds,4.94,✅ Safe,2025-08-23 16:48:08
+Mawella,Sri Lanka,6.0266294,80.360993,27.23,Broken clouds,4.64,✅ Safe,2025-08-23 16:48:09
+Oluvil,Sri Lanka,7.2833,81.85,29.13,Overcast clouds,7.76,⚠ Moderate,2025-08-23 16:48:10
+Galle,Sri Lanka,6.0535185,80.2209773,27.45,Broken clouds,5.03,⚠ Moderate,2025-08-23 16:48:12

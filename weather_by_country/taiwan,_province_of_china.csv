@@ -1,0 +1,12 @@
+Port,Country,Latitude,Longitude,Temperature (°C),Weather,Wind (m/s),Safety Status,Updated_At
+Hukou,"Taiwan, Province of China",24.9,121.05,30.52,Clear sky,2.26,✅ Safe,2025-08-23 17:04:06
+Sha-lun,"Taiwan, Province of China",25.1,121.2167,31.66,Clear sky,2.41,✅ Safe,2025-08-23 17:04:08
+Taipei,"Taiwan, Province of China",25.0333,121.5167,30.42,Scattered clouds,1.88,✅ Safe,2025-08-23 17:04:09
+Wu-tu,"Taiwan, Province of China",25.0833,121.6667,29.03,Few clouds,3.23,✅ Safe,2025-08-23 17:04:11
+Port of Keelung,"Taiwan, Province of China",25.15,121.7333333,32.85,Clear sky,5.28,⚠ Moderate,2025-08-23 17:04:12
+Nangang,"Taiwan, Province of China",25.083,122.0,31.91,Clear sky,9.15,⚠ Moderate,2025-08-23 17:04:14
+Bali,"Taiwan, Province of China",25.15,121.4,30.51,Clear sky,1.68,✅ Safe,2025-08-23 17:04:15
+Kaohsiung,"Taiwan, Province of China",22.6272784,120.3014353,29.99,Scattered clouds,3.15,✅ Safe,2025-08-23 17:04:17
+Nantou,"Taiwan, Province of China",23.9,120.683,29.18,Broken clouds,0.69,✅ Safe,2025-08-23 17:04:18
+Taichung,"Taiwan, Province of China",24.1477358,120.6736482,30.31,Broken clouds,1.19,✅ Safe,2025-08-23 17:04:19
+Taoyuan,"Taiwan, Province of China",24.9936281,121.3009798,30.16,Clear sky,1.66,✅ Safe,2025-08-23 17:04:21

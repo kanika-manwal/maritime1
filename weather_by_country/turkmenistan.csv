@@ -1,0 +1,5 @@
+Port,Country,Latitude,Longitude,Temperature (°C),Weather,Wind (m/s),Safety Status,Updated_At
+Cheleken,Turkmenistan,39.4,53.1333,27.09,Clear sky,3.73,✅ Safe,2025-08-23 17:01:06
+Halach,Turkmenistan,38.0667,64.8833,37.81,Clear sky,6.63,⚠ Moderate,2025-08-23 17:01:08
+Krasnovodsk,Turkmenistan,40.0167,52.9667,30.02,Clear sky,4.21,✅ Safe,2025-08-23 17:01:09
+Turkmenbashi,Turkmenistan,40.0167,52.9667,30.02,Clear sky,4.21,✅ Safe,2025-08-23 17:01:11

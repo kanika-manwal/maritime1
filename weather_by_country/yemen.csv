@@ -1,0 +1,7 @@
+Port,Country,Latitude,Longitude,Temperature (°C),Weather,Wind (m/s),Safety Status,Updated_At
+Hodeidah,Yemen,14.8333,42.9,31.95,Broken clouds,3.91,✅ Safe,2025-08-23 17:07:02
+Little Aden,Yemen,12.7333,44.8667,29.31,Scattered clouds,5.08,⚠ Moderate,2025-08-23 17:07:04
+Perim Island,Yemen,12.65,43.4167,30.85,Broken clouds,1.59,✅ Safe,2025-08-23 17:07:05
+Suqutra,Yemen,12.5,54.0,23.66,Broken clouds,8.68,⚠ Moderate,2025-08-23 17:07:07
+Aden,Yemen,12.7854969,45.0186548,29.56,Scattered clouds,5.46,⚠ Moderate,2025-08-23 17:07:08
+Mukalla,Yemen,14.5404328,49.127197,32.53,Scattered clouds,13.41,⚡ Dangerous,2025-08-23 17:07:10

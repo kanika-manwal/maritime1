@@ -1,0 +1,417 @@
+Port,Country,Latitude,Longitude,Temperature (°C),Weather,Wind (m/s),Safety Status,Updated_At
+A Baiuca,Spain,43.3,-8.5,25.54,Clear sky,3.35,✅ Safe,2025-08-23 19:52:50
+Adra,Spain,36.75,-3.0167,24.39,Few clouds,1.78,✅ Safe,2025-08-23 19:52:53
+Agaete,Spain,28.1167,-15.7,26.58,Clear sky,6.55,⚠ Moderate,2025-08-23 19:52:55
+Aguilas,Spain,37.4,-1.5833,29.2,Clear sky,4.36,✅ Safe,2025-08-23 19:52:56
+Alcanar,Spain,40.55,0.4833,28.32,Clear sky,5.64,⚠ Moderate,2025-08-23 19:52:58
+Algorta,Spain,43.35,-3.0167,24.9,Clear sky,4.09,✅ Safe,2025-08-23 19:52:59
+Allariz,Spain,42.1833,-7.8,33.97,Clear sky,1.15,✅ Safe,2025-08-23 19:53:01
+Almendricos,Spain,37.4667,-1.7833,28.11,Clear sky,5.0,⚠ Moderate,2025-08-23 19:53:04
+Almeria,Spain,36.8333,-2.45,27.71,Scattered clouds,5.4,⚠ Moderate,2025-08-23 19:53:07
+Ametlla,Spain,41.5667,1.25,25.97,Clear sky,4.41,✅ Safe,2025-08-23 19:53:09
+Ampuero,Spain,43.35,-3.4167,26.86,Clear sky,3.91,✅ Safe,2025-08-23 19:53:11
+Andosilla,Spain,42.3833,-1.95,28.08,Clear sky,1.61,✅ Safe,2025-08-23 19:53:13
+Argelaguer,Spain,42.2167,2.65,29.15,Scattered clouds,3.06,✅ Safe,2025-08-23 19:53:15
+Avinyo,Spain,41.8667,1.9667,26.94,Clear sky,2.94,✅ Safe,2025-08-23 19:53:17
+Bacaicoa,Spain,42.8833,-2.1,25.95,Clear sky,1.28,✅ Safe,2025-08-23 19:53:18
+Banyeres del Penedes,Spain,41.1,1.5167,25.97,Clear sky,7.16,⚠ Moderate,2025-08-23 19:53:19
+Barbate de Franco,Spain,36.1833,-5.9167,26.06,Few clouds,4.57,✅ Safe,2025-08-23 19:53:22
+Begur,Spain,41.95,3.2,29.8,Clear sky,4.38,✅ Safe,2025-08-23 19:53:23
+Belmonte,Spain,39.5667,-2.7,30.74,Clear sky,2.91,✅ Safe,2025-08-23 19:53:25
+Benicull,Spain,39.1833,-0.3833,29.77,Clear sky,7.45,⚠ Moderate,2025-08-23 19:53:27
+Benimodo,Spain,39.2167,-0.5167,29.78,Clear sky,8.0,⚠ Moderate,2025-08-23 19:53:29
+Bermeo,Spain,43.4333,-2.7167,23.78,Clear sky,5.49,⚠ Moderate,2025-08-23 19:53:31
+Bilbao,Spain,43.25,-2.9667,26.56,Clear sky,3.25,✅ Safe,2025-08-23 19:53:33
+Binissalem,Spain,39.6833,2.8333,29.37,Few clouds,1.74,✅ Safe,2025-08-23 19:53:35
+Buenavista del Norte,Spain,28.3667,-16.9,24.95,Clear sky,6.19,⚠ Moderate,2025-08-23 19:53:37
+Burgo de Osma,Spain,41.5667,-3.0667,27.84,Clear sky,4.28,✅ Safe,2025-08-23 19:53:39
+Cabo de Palos,Spain,37.6333,-0.6833,26.03,Clear sky,4.26,✅ Safe,2025-08-23 19:53:41
+Cabuenes,Spain,43.5167,-5.6,26.29,Clear sky,3.85,✅ Safe,2025-08-23 19:53:43
+Cadaques,Spain,42.2833,3.2833,29.62,Clear sky,5.63,⚠ Moderate,2025-08-23 19:53:45
+Calella,Spain,41.6167,2.6667,29.91,Clear sky,5.68,⚠ Moderate,2025-08-23 19:53:47
+Caleta de Sebo,Spain,29.2333,-13.5,22.11,Clear sky,6.68,⚠ Moderate,2025-08-23 19:53:48
+Calles,Spain,39.7333,-0.9667,27.99,Few clouds,5.06,⚠ Moderate,2025-08-23 19:53:50
+Camarinas,Spain,43.1167,-9.1667,22.37,Clear sky,2.27,✅ Safe,2025-08-23 19:53:52
+Cambrils,Spain,41.0667,1.0667,29.6,Clear sky,7.5,⚠ Moderate,2025-08-23 19:53:54
+Campanillas,Spain,36.7167,-4.5333,24.99,Clear sky,4.15,✅ Safe,2025-08-23 19:53:55
+Campllong,Spain,41.8833,2.8167,29.75,Clear sky,4.33,✅ Safe,2025-08-23 19:53:57
+Capellades,Spain,41.5333,1.7,26.59,Clear sky,4.58,✅ Safe,2025-08-23 19:53:59
+Carboneras,Spain,36.9833,-1.8833,26.87,Clear sky,4.43,✅ Safe,2025-08-23 19:54:01
+Carino,Spain,43.75,-7.8667,19.0,Few clouds,10.91,⚡ Dangerous,2025-08-23 19:54:03
+Carrizal,Spain,27.9,-15.4,26.48,Clear sky,5.99,⚠ Moderate,2025-08-23 19:54:04
+Cartagena,Spain,37.6,-0.9833,29.22,Clear sky,4.86,✅ Safe,2025-08-23 19:54:06
+Casar de Caceres,Spain,39.5667,-6.4167,34.51,Clear sky,2.62,✅ Safe,2025-08-23 19:54:08
+Castellon de la Plana,Spain,39.9833,-0.0333,29.58,Clear sky,5.62,⚠ Moderate,2025-08-23 19:54:10
+Castillazuelo,Spain,42.0667,0.6667,27.08,Clear sky,4.32,✅ Safe,2025-08-23 19:54:12
+Castropol,Spain,43.5333,-7.0333,26.45,Clear sky,3.28,✅ Safe,2025-08-23 19:54:14
+Castro-Urdiales,Spain,43.3833,-3.2167,27.06,Clear sky,4.65,✅ Safe,2025-08-23 19:54:15
+Catoira,Spain,42.6667,-8.7167,30.55,Clear sky,3.02,✅ Safe,2025-08-23 19:54:17
+Cedeira,Spain,43.65,-8.05,24.68,Few clouds,5.98,⚠ Moderate,2025-08-23 19:54:19
+Celeiro,Spain,42.7,-7.05,25.88,Clear sky,2.14,✅ Safe,2025-08-23 19:54:21
+Cigales,Spain,41.7667,-4.7,29.43,Clear sky,1.51,✅ Safe,2025-08-23 19:54:23
+Corcubion,Spain,42.95,-9.1833,19.7,Clear sky,2.08,✅ Safe,2025-08-23 19:54:25
+Costa Adeje,Spain,28.0667,-16.75,26.64,Clear sky,1.81,✅ Safe,2025-08-23 19:54:26
+Cuarte de Huerva,Spain,41.5833,-0.9167,29.12,Clear sky,1.4,✅ Safe,2025-08-23 19:54:27
+Deba,Spain,43.3,-2.35,27.34,Clear sky,3.05,✅ Safe,2025-08-23 19:54:29
+Dos Aguas,Spain,39.2833,-0.8,28.26,Clear sky,4.89,✅ Safe,2025-08-23 19:54:31
+Echarri-Aranaz,Spain,42.9,-2.0667,26.61,Clear sky,1.35,✅ Safe,2025-08-23 19:54:33
+Ejea de los Caballeros,Spain,42.1167,-1.1333,29.69,Clear sky,2.09,✅ Safe,2025-08-23 19:54:35
+El Astillero,Spain,43.4,-3.8167,25.98,Clear sky,5.61,⚠ Moderate,2025-08-23 19:54:36
+El Grao,Spain,39.9667,0.0167,29.55,Clear sky,5.47,⚠ Moderate,2025-08-23 19:54:38
+El Medano,Spain,28.0333,-16.5333,26.2,Clear sky,6.9,⚠ Moderate,2025-08-23 19:54:40
+El Pedernoso,Spain,39.4833,-2.75,31.27,Clear sky,3.05,✅ Safe,2025-08-23 19:54:42
+El Port,Spain,39.7667,2.7,28.44,Few clouds,3.4,✅ Safe,2025-08-23 19:54:44
+Elvillar,Spain,42.5706068,-2.5433183,26.82,Clear sky,0.66,✅ Safe,2025-08-23 19:54:46
+Escorca,Spain,39.8167,2.85,26.36,Few clouds,1.88,✅ Safe,2025-08-23 19:54:48
+Estadilla,Spain,42.05,0.25,28.53,Clear sky,3.55,✅ Safe,2025-08-23 19:54:50
+Ezcaray,Spain,42.3167,-3.0167,24.77,Clear sky,3.65,✅ Safe,2025-08-23 19:54:52
+Ferrol,Spain,43.4833,-8.25,22.11,Clear sky,3.26,✅ Safe,2025-08-23 19:54:53
+Fontanar,Spain,40.7333,-3.1667,30.92,Clear sky,5.11,⚠ Moderate,2025-08-23 19:54:55
+Fuente-Alamo,Spain,38.7,-1.4333,26.42,Clear sky,5.71,⚠ Moderate,2025-08-23 19:54:57
+Fuenterrabia,Spain,43.3667,-1.7833,27.61,Clear sky,3.91,✅ Safe,2025-08-23 19:54:59
+Gandia,Spain,38.9667,-0.1833,29.6,Clear sky,4.69,✅ Safe,2025-08-23 19:55:01
+Garachico,Spain,28.3667,-16.75,26.5,Few clouds,3.04,✅ Safe,2025-08-23 19:55:02
+Garriguella,Spain,42.3333,3.0667,30.13,Clear sky,5.47,⚠ Moderate,2025-08-23 19:55:04
+Gijon,Spain,43.5333,-5.6667,26.17,Clear sky,3.53,✅ Safe,2025-08-23 19:55:06
+Grajal de Ribera,Spain,42.1833,-5.6167,27.63,Clear sky,2.69,✅ Safe,2025-08-23 19:55:08
+Granyanella,Spain,41.6667,1.2167,27.63,Clear sky,4.2,✅ Safe,2025-08-23 19:55:09
+Grove,Spain,42.5,-8.8667,23.49,Clear sky,2.18,✅ Safe,2025-08-23 19:55:11
+Guijuelo,Spain,40.55,-5.6667,29.02,Clear sky,5.95,⚠ Moderate,2025-08-23 19:55:12
+Higuera la Real,Spain,38.1333,-6.6833,31.71,Clear sky,4.81,✅ Safe,2025-08-23 19:55:14
+Hormilla,Spain,42.4333,-2.7667,27.67,Clear sky,2.75,✅ Safe,2025-08-23 19:55:16
+Ibiza,Spain,38.9,1.4333,27.59,Clear sky,4.4,✅ Safe,2025-08-23 19:55:17
+Inca,Spain,39.7167,2.9,29.62,Few clouds,1.35,✅ Safe,2025-08-23 19:55:19
+Iurreta,Spain,43.1667,-2.6333,27.44,Clear sky,2.44,✅ Safe,2025-08-23 19:55:21
+Javea,Spain,38.7833,0.1667,27.98,Clear sky,6.28,⚠ Moderate,2025-08-23 19:55:23
+La Ametlla de Mar,Spain,40.9,0.8,29.13,Clear sky,6.3,⚠ Moderate,2025-08-23 19:55:24
+La Batlloria,Spain,41.7167,2.55,29.48,Few clouds,3.52,✅ Safe,2025-08-23 19:55:25
+La Coruna (A Coruna),Spain,43.3667,-8.3833,24.76,Clear sky,3.68,✅ Safe,2025-08-23 19:55:26
+La Escala (L'Escala),Spain,42.1167,3.1333,30.17,Clear sky,5.68,⚠ Moderate,2025-08-23 19:55:28
+La Guardia,Spain,41.9,-8.8833,22.45,Clear sky,1.97,✅ Safe,2025-08-23 19:55:30
+La Restinga,Spain,27.6167,-17.9833,22.81,Clear sky,7.05,⚠ Moderate,2025-08-23 19:55:32
+La Selva del Camp,Spain,41.2,1.1333,28.56,Clear sky,6.45,⚠ Moderate,2025-08-23 19:55:34
+La Seu d'Urgell,Spain,42.3667,1.45,25.42,Clear sky,3.34,✅ Safe,2025-08-23 19:55:36
+La Zarza,Spain,38.8167,-6.2167,35.82,Clear sky,3.88,✅ Safe,2025-08-23 19:55:37
+Lage,Spain,43.2167,-9.0,23.62,Clear sky,2.62,✅ Safe,2025-08-23 19:55:39
+Lanzarote,Spain,28.9667,-13.5333,24.64,Clear sky,7.41,⚠ Moderate,2025-08-23 19:55:41
+Lapuebla de Labarca,Spain,42.5,-2.5667,27.52,Clear sky,1.13,✅ Safe,2025-08-23 19:55:43
+Las Casas de Alcanar,Spain,40.55,0.5333,29.13,Clear sky,5.39,⚠ Moderate,2025-08-23 19:55:45
+Las Noras de Daza,Spain,36.75,-2.7333,27.08,Few clouds,3.06,✅ Safe,2025-08-23 19:55:46
+Las Palmas de Gran Canaria,Spain,28.1,-15.4167,24.85,Few clouds,4.09,✅ Safe,2025-08-23 19:55:48
+Lecumberri,Spain,43.0,-1.8833,25.5,Clear sky,1.56,✅ Safe,2025-08-23 19:55:50
+Legutiano,Spain,42.9667,-2.6333,25.84,Clear sky,2.41,✅ Safe,2025-08-23 19:55:52
+Les Borges del Camp,Spain,41.1667,1.0167,28.64,Clear sky,5.61,⚠ Moderate,2025-08-23 19:55:54
+Lizartza,Spain,43.3167,-1.9833,24.79,Clear sky,3.51,✅ Safe,2025-08-23 19:55:56
+Lloret de Mar,Spain,41.7,2.85,29.86,Clear sky,5.4,⚠ Moderate,2025-08-23 19:55:57
+Lloseta,Spain,39.7167,2.8667,28.45,Few clouds,1.2,✅ Safe,2025-08-23 19:55:59
+Madridejos,Spain,39.4667,-3.5333,32.17,Clear sky,3.98,✅ Safe,2025-08-23 19:56:01
+"Mahon, Menorca",Spain,39.8833,4.25,27.01,Clear sky,4.58,✅ Safe,2025-08-23 19:56:03
+Malaga,Spain,36.7167,-4.4167,25.03,Clear sky,3.44,✅ Safe,2025-08-23 19:56:04
+Malgrat de Mar,Spain,41.65,2.75,30.06,Clear sky,5.43,⚠ Moderate,2025-08-23 19:56:06
+Maliano,Spain,43.4167,-3.8333,25.98,Clear sky,5.61,⚠ Moderate,2025-08-23 19:56:08
+Malpica (Malpica de Bergantinos),Spain,43.3167,-8.8,23.16,Clear sky,3.69,✅ Safe,2025-08-23 19:56:10
+Mascaraque,Spain,39.7167,-3.8167,32.15,Clear sky,0.61,✅ Safe,2025-08-23 19:56:12
+Masnou,Spain,41.4833,2.3167,29.85,Clear sky,5.77,⚠ Moderate,2025-08-23 19:56:14
+Miraclamp,Spain,41.6,0.8667,28.83,Clear sky,3.72,✅ Safe,2025-08-23 19:56:16
+Miranda de Ebro,Spain,42.6833,-2.95,27.49,Clear sky,1.72,✅ Safe,2025-08-23 19:56:18
+Moana,Spain,42.2833,-8.7333,22.37,Clear sky,2.38,✅ Safe,2025-08-23 19:56:20
+Mogarraz,Spain,40.4833,-6.05,31.09,Clear sky,3.96,✅ Safe,2025-08-23 19:56:22
+Mojacar,Spain,37.15,-1.85,28.86,Clear sky,4.69,✅ Safe,2025-08-23 19:56:24
+Montblanc,Spain,41.3833,1.1667,28.09,Clear sky,2.27,✅ Safe,2025-08-23 19:56:25
+Montesquiu,Spain,42.1,2.2,26.34,Clear sky,3.13,✅ Safe,2025-08-23 19:56:27
+Montiel,Spain,38.7,-2.8667,30.29,Clear sky,4.05,✅ Safe,2025-08-23 19:56:29
+Moral de Calatrava,Spain,38.8333,-3.5833,32.47,Clear sky,4.17,✅ Safe,2025-08-23 19:56:31
+Morro del Jable,Spain,28.05,-14.3333,22.46,Clear sky,1.74,✅ Safe,2025-08-23 19:56:32
+Motrico (Mutriku),Spain,43.3,-2.3833,27.34,Clear sky,3.05,✅ Safe,2025-08-23 19:56:34
+Mourente,Spain,43.5667,-7.2667,25.54,Clear sky,3.55,✅ Safe,2025-08-23 19:56:36
+Munguia,Spain,43.35,-2.8333,27.77,Clear sky,4.14,✅ Safe,2025-08-23 19:56:37
+Murillo de Rio Leza,Spain,42.4,-2.3167,27.47,Clear sky,3.08,✅ Safe,2025-08-23 19:56:38
+Musel-Arnao,Spain,43.5667,-5.7,25.28,Clear sky,4.67,✅ Safe,2025-08-23 19:56:40
+Najera,Spain,42.4167,-2.7333,27.89,Clear sky,2.59,✅ Safe,2025-08-23 19:56:42
+Nuevo Baztan,Spain,40.3667,-3.25,30.18,Clear sky,3.93,✅ Safe,2025-08-23 19:56:43
+Obanos,Spain,42.6833,-1.7833,27.59,Clear sky,1.53,✅ Safe,2025-08-23 19:56:45
+Olazagutia,Spain,42.8667,-2.2,25.38,Clear sky,1.56,✅ Safe,2025-08-23 19:56:47
+Ondarroa,Spain,43.3167,-2.4167,24.48,Clear sky,3.33,✅ Safe,2025-08-23 19:56:48
+Oroso,Spain,42.9833,-8.4333,33.24,Clear sky,3.03,✅ Safe,2025-08-23 19:56:50
+Ortigueira,Spain,43.6667,-7.85,24.99,Clear sky,6.59,⚠ Moderate,2025-08-23 19:56:52
+Outes,Spain,42.85,-8.9,28.4,Few clouds,2.67,✅ Safe,2025-08-23 19:56:54
+Palamos,Spain,41.85,3.1333,30.07,Clear sky,4.28,✅ Safe,2025-08-23 19:56:55
+Palma de Mallorca,Spain,39.5667,2.6333,28.45,Clear sky,5.03,⚠ Moderate,2025-08-23 19:56:57
+Palomeque,Spain,40.1167,-3.95,31.73,Clear sky,2.26,✅ Safe,2025-08-23 19:56:59
+Pancorbo,Spain,42.6333,-3.1,26.71,Clear sky,2.41,✅ Safe,2025-08-23 19:57:01
+Petra,Spain,39.6167,3.1,29.97,Few clouds,1.63,✅ Safe,2025-08-23 19:57:02
+Pitillas,Spain,42.4167,-1.6167,28.41,Clear sky,1.96,✅ Safe,2025-08-23 19:57:04
+Playa Den Bossa,Spain,38.8833,1.4167,28.31,Clear sky,4.51,✅ Safe,2025-08-23 19:57:06
+Playa San Juan,Spain,28.1667,-16.8,29.77,Clear sky,1.89,✅ Safe,2025-08-23 19:57:08
+Pola de Siero,Spain,43.4,-5.65,24.29,Clear sky,3.07,✅ Safe,2025-08-23 19:57:10
+Porreras,Spain,39.5167,3.0,28.63,Clear sky,4.9,✅ Safe,2025-08-23 19:57:12
+Posada de Llanera,Spain,43.4333,-5.85,25.58,Clear sky,3.06,✅ Safe,2025-08-23 19:57:14
+Puebla de Sancho Perez,Spain,38.4,-6.4,33.05,Clear sky,6.35,⚠ Moderate,2025-08-23 19:57:15
+Puebla del Caraminal,Spain,42.6,-8.9333,22.42,Clear sky,2.06,✅ Safe,2025-08-23 19:57:17
+Puerto de la Cruz,Spain,28.4167,-16.55,28.23,Scattered clouds,4.88,✅ Safe,2025-08-23 19:57:19
+Puerto de la Estaca,Spain,27.7833,-17.9,19.03,Clear sky,7.76,⚠ Moderate,2025-08-23 19:57:21
+Puerto de la Selva,Spain,42.3333,3.2,28.49,Clear sky,5.81,⚠ Moderate,2025-08-23 19:57:23
+Puerto de Playa de Santiago,Spain,28.0333,-17.2,22.44,Clear sky,0.74,✅ Safe,2025-08-23 19:57:25
+Puerto de Sagunto,Spain,39.65,-0.2167,29.76,Scattered clouds,4.92,✅ Safe,2025-08-23 19:57:26
+Puig-reig,Spain,41.9833,1.8667,26.93,Clear sky,3.39,✅ Safe,2025-08-23 19:57:28
+Puras,Spain,41.1833,-4.65,29.61,Clear sky,4.17,✅ Safe,2025-08-23 19:57:30
+Rajadell,Spain,41.7167,1.7,26.97,Clear sky,3.98,✅ Safe,2025-08-23 19:57:32
+Rejected,Spain,37.4667,-0.8167,26.67,Clear sky,4.62,✅ Safe,2025-08-23 19:57:34
+Renteria,Spain,43.3167,-1.9,27.48,Clear sky,3.58,✅ Safe,2025-08-23 19:57:35
+Ribeira (Santa Uxia),Spain,42.55,-9.0,20.65,Clear sky,2.27,✅ Safe,2025-08-23 19:57:37
+Ripoll,Spain,42.2,2.1833,25.74,Clear sky,3.4,✅ Safe,2025-08-23 19:57:39
+Riudecanyes,Spain,41.1167,0.95,27.93,Clear sky,5.21,⚠ Moderate,2025-08-23 19:57:41
+Rotova,Spain,38.9333,-0.25,28.88,Clear sky,3.83,✅ Safe,2025-08-23 19:57:42
+Rubielos de Mora,Spain,40.1833,-0.65,24.39,Broken clouds,5.19,⚠ Moderate,2025-08-23 19:57:44
+Rueda,Spain,41.4167,-4.95,30.04,Clear sky,3.02,✅ Safe,2025-08-23 19:57:46
+Sagunto,Spain,39.6833,-0.2667,29.29,Scattered clouds,5.14,⚠ Moderate,2025-08-23 19:57:48
+Salinas de Oro,Spain,42.7833,-1.8833,24.8,Clear sky,1.16,✅ Safe,2025-08-23 19:57:50
+Salinas De Pamplona,Spain,42.75,-1.65,27.05,Clear sky,1.44,✅ Safe,2025-08-23 19:57:52
+San Asensio,Spain,42.5,-2.75,27.57,Clear sky,1.73,✅ Safe,2025-08-23 19:57:54
+San Bartolome de Tirajana,Spain,27.9249459,-15.5730295,24.22,Clear sky,2.77,✅ Safe,2025-08-23 19:57:55
+San Carlos de la Rapita,Spain,40.6167,0.6,29.26,Clear sky,5.37,⚠ Moderate,2025-08-23 19:57:57
+San Cristobal de Entrevinas,Spain,42.05,-5.6333,28.32,Clear sky,1.92,✅ Safe,2025-08-23 19:57:59
+San Feliu de Buxalleu,Spain,41.7833,2.5833,28.77,Few clouds,2.61,✅ Safe,2025-08-23 19:58:01
+San Fernando,Spain,36.4667,-6.2,25.31,Clear sky,5.91,⚠ Moderate,2025-08-23 19:58:02
+San Julian de Ramis,Spain,42.0167,2.85,30.05,Few clouds,3.84,✅ Safe,2025-08-23 19:58:04
+San Mames De Meruelo,Spain,43.45,-3.5667,25.68,Clear sky,5.44,⚠ Moderate,2025-08-23 19:58:06
+San Miguel Del Arroyo,Spain,41.4333,-4.45,28.98,Clear sky,3.77,✅ Safe,2025-08-23 19:58:08
+San Pedro Pescador,Spain,42.1833,3.0833,30.38,Clear sky,6.28,⚠ Moderate,2025-08-23 19:58:09
+San Roman de Hornija,Spain,41.4833,-5.2833,30.4,Clear sky,1.87,✅ Safe,2025-08-23 19:58:11
+San Vicente,Spain,42.45,-7.0667,28.9,Clear sky,0.86,✅ Safe,2025-08-23 19:58:13
+San Vicente de la Barquera,Spain,43.3833,-4.3833,26.35,Clear sky,5.38,⚠ Moderate,2025-08-23 19:58:15
+Sangenjo,Spain,42.4,-8.8167,22.42,Clear sky,1.94,✅ Safe,2025-08-23 19:58:17
+Sanguineda,Spain,42.1833,-8.6333,24.25,Clear sky,3.18,✅ Safe,2025-08-23 19:58:19
+Sant Feliu de Guixols,Spain,41.7833,3.0333,29.75,Clear sky,5.15,⚠ Moderate,2025-08-23 19:58:20
+Sant Feliu de Llobregat,Spain,41.3833,2.05,29.26,Clear sky,6.63,⚠ Moderate,2025-08-23 19:58:22
+Sant Joan Despi,Spain,41.3667,2.0667,29.72,Clear sky,6.61,⚠ Moderate,2025-08-23 19:58:24
+Sant Lluis,Spain,39.8333,4.25,26.55,Clear sky,4.71,✅ Safe,2025-08-23 19:58:26
+Sant Miquel de Fluvia,Spain,42.1667,2.9833,30.15,Clear sky,6.18,⚠ Moderate,2025-08-23 19:58:28
+Santa Agueda,Spain,38.1667,-0.7833,30.1,Clear sky,5.53,⚠ Moderate,2025-08-23 19:58:30
+Santa Cruz de La Palma,Spain,28.6833,-17.7667,23.9,Few clouds,5.03,⚠ Moderate,2025-08-23 19:58:32
+Santa Eugenia,Spain,42.55,-9.0,20.65,Clear sky,2.27,✅ Safe,2025-08-23 19:58:34
+Santa Eulalia del Rio,Spain,38.9833,1.5167,28.41,Clear sky,4.42,✅ Safe,2025-08-23 19:58:36
+Santa Ursula,Spain,28.4167,-16.4667,25.25,Scattered clouds,5.64,⚠ Moderate,2025-08-23 19:58:38
+Santervas De Campos,Spain,42.2167,-5.1,28.07,Clear sky,2.46,✅ Safe,2025-08-23 19:58:40
+Santiago del Campo,Spain,39.6333,-6.3667,34.81,Clear sky,2.53,✅ Safe,2025-08-23 19:58:41
+Santo Angel,Spain,37.9333,-1.1167,30.6,Clear sky,6.06,⚠ Moderate,2025-08-23 19:58:43
+Santurce,Spain,43.3333,-3.0333,27.73,Clear sky,3.66,✅ Safe,2025-08-23 19:58:45
+Santurtz,Spain,43.3167,-3.0167,27.73,Clear sky,3.66,✅ Safe,2025-08-23 19:58:46
+Sanxenxo,Spain,42.4,-8.8,22.42,Clear sky,1.94,✅ Safe,2025-08-23 19:58:48
+Sarral,Spain,41.4333,1.2333,27.7,Clear sky,2.46,✅ Safe,2025-08-23 19:58:50
+Sauzal,Spain,28.4667,-16.4167,19.52,Scattered clouds,6.08,⚠ Moderate,2025-08-23 19:58:51
+Sils,Spain,41.8,2.75,29.87,Clear sky,4.58,✅ Safe,2025-08-23 19:58:53
+Sitges,Spain,41.2333,1.8333,29.24,Clear sky,6.34,⚠ Moderate,2025-08-23 19:58:55
+Sobradelo,Spain,42.5833,-8.7833,28.52,Clear sky,2.79,✅ Safe,2025-08-23 19:58:56
+Son (Puerto del Son),Spain,42.6833,-9.0167,17.92,Few clouds,1.96,✅ Safe,2025-08-23 19:58:58
+Tabuenca,Spain,41.7,-1.55,26.7,Clear sky,4.73,✅ Safe,2025-08-23 19:59:00
+Tazacorte,Spain,28.6333,-17.9333,24.94,Clear sky,1.26,✅ Safe,2025-08-23 19:59:02
+Tejina,Spain,28.5333,-16.35,21.56,Scattered clouds,5.96,⚠ Moderate,2025-08-23 19:59:03
+Tijarafe,Spain,28.7,-17.95,22.84,Clear sky,1.35,✅ Safe,2025-08-23 19:59:05
+Torredembarra,Spain,41.15,1.4,29.54,Clear sky,7.06,⚠ Moderate,2025-08-23 19:59:07
+Torrente,Spain,39.4333,-0.4667,29.72,Clear sky,7.47,⚠ Moderate,2025-08-23 19:59:09
+Tossa (Tossa de Mar),Spain,41.7167,2.9333,29.77,Clear sky,5.81,⚠ Moderate,2025-08-23 19:59:10
+Trebujena,Spain,36.8667,-6.1667,29.78,Clear sky,7.2,⚠ Moderate,2025-08-23 19:59:12
+Trobajo del Cerecedo,Spain,42.5667,-5.5833,26.78,Clear sky,4.38,✅ Safe,2025-08-23 19:59:14
+Trubia,Spain,43.5,-5.7333,25.77,Clear sky,3.19,✅ Safe,2025-08-23 19:59:16
+Ucieda,Spain,43.25,-4.2333,24.86,Clear sky,2.61,✅ Safe,2025-08-23 19:59:17
+Urroz,Spain,42.7833,-1.45,26.76,Clear sky,1.83,✅ Safe,2025-08-23 19:59:19
+Valdetorres de Jarama,Spain,40.7,-3.5,30.77,Clear sky,4.33,✅ Safe,2025-08-23 19:59:20
+Vallcarca,Spain,41.2333,1.8667,29.48,Clear sky,6.34,⚠ Moderate,2025-08-23 19:59:22
+Vidania,Spain,43.1333,-2.15,25.26,Clear sky,2.57,✅ Safe,2025-08-23 19:59:23
+Villabona,Spain,43.1833,-2.05,28.52,Clear sky,2.7,✅ Safe,2025-08-23 19:59:25
+Villaflor,Spain,41.5833,-5.9833,29.6,Clear sky,0.62,✅ Safe,2025-08-23 19:59:27
+Villagarcia de Arosa,Spain,42.6,-8.75,28.52,Clear sky,2.79,✅ Safe,2025-08-23 19:59:28
+Villanueva y Geltru (Vilanova i la Geltru),Spain,41.2167,1.7333,29.71,Clear sky,6.3,⚠ Moderate,2025-08-23 19:59:30
+Villarreal de Alava,Spain,42.9833,-2.6333,25.65,Clear sky,2.39,✅ Safe,2025-08-23 19:59:32
+Villasana De Mena,Spain,43.1,-3.2833,26.33,Clear sky,1.8,✅ Safe,2025-08-23 19:59:34
+Vitoria-Gasteiz,Spain,42.85,-2.6667,26.22,Clear sky,2.63,✅ Safe,2025-08-23 19:59:36
+Viveiro,Spain,43.6667,-7.6,24.55,Clear sky,5.94,⚠ Moderate,2025-08-23 19:59:38
+Vizmalo,Spain,42.1667,-4.1,27.16,Clear sky,1.88,✅ Safe,2025-08-23 19:59:40
+Zalain,Spain,43.2833,-1.7,26.12,Clear sky,3.24,✅ Safe,2025-08-23 19:59:42
+Zuera,Spain,41.8667,-0.7833,29.2,Clear sky,1.72,✅ Safe,2025-08-23 19:59:43
+Port of Barcelona,Spain,41.33333333,2.166666667,26.3,Clear sky,6.71,⚠ Moderate,2025-08-23 19:59:45
+Port of Valencia,Spain,39.45,-0.3,26.32,Clear sky,6.19,⚠ Moderate,2025-08-23 19:59:47
+Port of Algeciras,Spain,36.1333,-5.4333,25.4,Scattered clouds,5.81,⚠ Moderate,2025-08-23 19:59:49
+Sa Canal,Spain,38.833,1.383,26.94,Clear sky,4.38,✅ Safe,2025-08-23 19:59:51
+Los Abrigos,Spain,28.03333,-16.65,25.17,Clear sky,4.12,✅ Safe,2025-08-23 19:59:53
+Abanto,Spain,43.317,-4.5,26.28,Clear sky,3.65,✅ Safe,2025-08-23 19:59:54
+Aldan-Hio,Spain,42.28333,-8.81667,20.56,Clear sky,1.88,✅ Safe,2025-08-23 19:59:55
+Alcaudete de la Jaya,Spain,39.783,-4.867,33.78,Clear sky,1.39,✅ Safe,2025-08-23 19:59:57
+Alcala,Spain,40.4843898,-3.3688023,31.41,Clear sky,4.16,✅ Safe,2025-08-23 19:59:59
+Alicante,Spain,38.3459963,-0.4906855,28.32,Clear sky,3.7,✅ Safe,2025-08-23 20:00:01
+Almorox,Spain,40.233,-4.383,33.24,Clear sky,2.71,✅ Safe,2025-08-23 20:00:03
+Armintza,Spain,43.43333,-2.9,23.52,Clear sky,5.62,⚠ Moderate,2025-08-23 20:00:04
+Ataquines,Spain,41.183,-4.8,30.11,Clear sky,4.24,✅ Safe,2025-08-23 20:00:06
+Aviles,Spain,43.5833,-5.9333,25.36,Clear sky,4.71,✅ Safe,2025-08-23 20:00:08
+Ayora,Spain,39.067,-1.05,28.89,Clear sky,4.81,✅ Safe,2025-08-23 20:00:10
+Barbate,Spain,36.18333,-5.91667,26.06,Few clouds,4.57,✅ Safe,2025-08-23 20:00:12
+Brena Baja,Spain,28.633,-17.75,23.27,Few clouds,6.28,⚠ Moderate,2025-08-23 20:00:13
+Bustio,Spain,43.38333,-4.51667,25.11,Clear sky,4.92,✅ Safe,2025-08-23 20:00:15
+Benegida,Spain,39.067,-0.55,31.91,Clear sky,7.15,⚠ Moderate,2025-08-23 20:00:17
+Berlanga,Spain,38.283,-5.817,32.14,Clear sky,6.14,⚠ Moderate,2025-08-23 20:00:19
+Berguenda,Spain,42.783,-3.05,24.86,Clear sky,1.63,✅ Safe,2025-08-23 20:00:22
+Barallobre,Spain,43.46667,-8.18333,25.82,Clear sky,2.88,✅ Safe,2025-08-23 20:00:23
+Banugues,Spain,43.63333,-5.8,24.01,Clear sky,6.18,⚠ Moderate,2025-08-23 20:00:26
+Boadilla del Monte,Spain,40.4122794,-3.8887699,31.61,Clear sky,2.24,✅ Safe,2025-08-23 20:00:27
+Barquero-Bares,Spain,43.73333,-7.7,22.36,Clear sky,7.27,⚠ Moderate,2025-08-23 20:00:29
+Bermiyo Sallago,Spain,41.367,-6.1,29.85,Clear sky,2.14,✅ Safe,2025-08-23 20:00:31
+Belvis Jara,Spain,39.75,-4.95,34.25,Clear sky,3.87,✅ Safe,2025-08-23 20:00:33
+Bouzas,Spain,42.23333,-8.75,21.82,Clear sky,2.37,✅ Safe,2025-08-23 20:00:34
+Cadiz,Spain,36.5270612,-6.2885962,24.26,Clear sky,5.14,⚠ Moderate,2025-08-23 20:00:36
+Castell de Ferro,Spain,36.71667,-3.35,24.21,Overcast clouds,1.58,✅ Safe,2025-08-23 20:00:38
+Combarro,Spain,42.43333,-8.7,25.38,Clear sky,2.33,✅ Safe,2025-08-23 20:00:40
+Carcaixent,Spain,39.067,-0.4,30.53,Clear sky,6.99,⚠ Moderate,2025-08-23 20:00:41
+Cabo de Cruz - Boiro,Spain,42.61667,-8.88333,23.49,Few clouds,2.29,✅ Safe,2025-08-23 20:00:43
+Cala-Ratjada,Spain,39.71667,3.46667,26.96,Clear sky,5.95,⚠ Moderate,2025-08-23 20:00:44
+Ceuta,Spain,35.8893874,-5.3213455,24.98,Broken clouds,4.19,✅ Safe,2025-08-23 20:00:46
+Casillas Flores,Spain,40.383,-6.75,30.44,Clear sky,4.07,✅ Safe,2025-08-23 20:00:48
+Calonge,Spain,41.867,3.083,28.94,Clear sky,4.31,✅ Safe,2025-08-23 20:00:50
+Consuegra,Spain,39.467,-3.6,32.34,Clear sky,4.08,✅ Safe,2025-08-23 20:00:51
+Cayon,Spain,43.31667,-8.6,24.77,Clear sky,2.92,✅ Safe,2025-08-23 20:00:53
+Camelle,Spain,43.18333,-9.08333,22.78,Clear sky,2.69,✅ Safe,2025-08-23 20:00:55
+Santa Cristina de Cobres,Spain,42.31667,-8.65,24.27,Clear sky,2.47,✅ Safe,2025-08-23 20:00:56
+Campoamor,Spain,37.9,-0.75,28.57,Clear sky,4.82,✅ Safe,2025-08-23 20:00:58
+Carranque,Spain,40.167,-3.9,32.06,Clear sky,2.14,✅ Safe,2025-08-23 20:01:00
+Cabo Roig,Spain,37.917,-0.733,28.41,Clear sky,4.83,✅ Safe,2025-08-23 20:01:02
+Carpio Tajo,Spain,39.883,-4.45,34.24,Clear sky,2.11,✅ Safe,2025-08-23 20:01:04
+La Carihuela,Spain,36.6,-4.53333,24.2,Scattered clouds,2.76,✅ Safe,2025-08-23 20:01:05
+Cisneros,Spain,42.217,-4.85,26.8,Clear sky,2.27,✅ Safe,2025-08-23 20:01:07
+Camarzana Tera,Spain,42.0,-6.017,28.95,Clear sky,3.31,✅ Safe,2025-08-23 20:01:08
+Carreira-Aguino,Spain,42.51667,-9.01667,21.01,Clear sky,2.62,✅ Safe,2025-08-23 20:01:10
+Darbo,Spain,42.25,-8.8,20.11,Clear sky,2.19,✅ Safe,2025-08-23 20:01:12
+El Pindo,Spain,42.9,-9.13333,22.19,Clear sky,2.36,✅ Safe,2025-08-23 20:01:14
+Cebolla,Spain,39.95,-4.567,33.74,Clear sky,2.16,✅ Safe,2025-08-23 20:01:16
+El Casar de Talamanca,Spain,40.7,-3.433,30.56,Clear sky,3.84,✅ Safe,2025-08-23 20:01:18
+El Puntal,Spain,43.53333,-5.38333,25.4,Clear sky,4.38,✅ Safe,2025-08-23 20:01:19
+Elanchove,Spain,43.4,-2.63333,24.07,Clear sky,4.39,✅ Safe,2025-08-23 20:01:21
+Empuriabrava,Spain,42.25,3.133,29.74,Clear sky,5.91,⚠ Moderate,2025-08-23 20:01:23
+Enguera,Spain,38.983,-0.683,31.03,Clear sky,3.38,✅ Safe,2025-08-23 20:01:25
+Huete,Spain,40.133,-2.683,30.81,Clear sky,3.66,✅ Safe,2025-08-23 20:01:27
+Estartit,Spain,42.05,3.2,29.35,Clear sky,5.48,⚠ Moderate,2025-08-23 20:01:28
+S'Estanyol,Spain,39.36667,2.91667,27.42,Clear sky,4.98,✅ Safe,2025-08-23 20:01:30
+Fuente Higuera,Spain,38.8,-0.88333,28.82,Clear sky,5.85,⚠ Moderate,2025-08-23 20:01:32
+Formentera Island,Spain,38.65,1.583,26.09,Clear sky,3.8,✅ Safe,2025-08-23 20:01:34
+La Font den Carros,Spain,38.917,-0.167,30.26,Clear sky,4.08,✅ Safe,2025-08-23 20:01:36
+Frades,Spain,43.05,-8.283,31.45,Clear sky,3.04,✅ Safe,2025-08-23 20:01:38
+Fermoselle,Spain,41.317,-6.383,30.91,Clear sky,3.39,✅ Safe,2025-08-23 20:01:40
+Fornells,Spain,40.05,4.13333,28.77,Clear sky,3.45,✅ Safe,2025-08-23 20:01:41
+Fuensalida,Spain,40.05,-4.2,32.79,Clear sky,2.03,✅ Safe,2025-08-23 20:01:43
+Puerto del Rosario-Fuerteventura,Spain,28.500821,-13.8628367,25.71,Scattered clouds,7.1,⚠ Moderate,2025-08-23 20:01:45
+Puerto de Granadilla,Spain,28.05,-16.483,25.61,Clear sky,9.55,⚠ Moderate,2025-08-23 20:01:47
+Lagartera,Spain,39.9,-5.2,35.54,Clear sky,0.12,✅ Safe,2025-08-23 20:01:49
+Guisamo Bergondo,Spain,43.3,-8.26667,26.49,Clear sky,3.44,✅ Safe,2025-08-23 20:01:51
+Gran Tarajal,Spain,28.2,-14.017,24.54,Few clouds,3.92,✅ Safe,2025-08-23 20:01:53
+Getxo,Spain,43.533,-3.017,22.98,Clear sky,7.21,⚠ Moderate,2025-08-23 20:01:55
+Hinojosa del Duque,Spain,38.5,-5.15,33.34,Clear sky,6.39,⚠ Moderate,2025-08-23 20:01:57
+Hermisende,Spain,41.967,-6.883,28.93,Clear sky,3.35,✅ Safe,2025-08-23 20:01:59
+Hontanaya,Spain,39.733,-2.833,30.99,Clear sky,3.52,✅ Safe,2025-08-23 20:02:01
+Huelva,Spain,37.261421,-6.9447224,25.11,Clear sky,4.65,✅ Safe,2025-08-23 20:02:02
+Isla de Arosa,Spain,42.56667,-8.88333,23.61,Clear sky,2.44,✅ Safe,2025-08-23 20:02:04
+Isla Tabarca,Spain,38.16667,-0.48333,26.77,Clear sky,3.28,✅ Safe,2025-08-23 20:02:06
+Belchite,Spain,41.3,-0.75,28.57,Clear sky,3.03,✅ Safe,2025-08-23 20:02:08
+Burujon,Spain,39.9,-4.3,33.61,Clear sky,2.05,✅ Safe,2025-08-23 20:02:09
+La Aldea,Spain,28.0,-15.81667,26.27,Clear sky,6.57,⚠ Moderate,2025-08-23 20:02:11
+Los Gigantes,Spain,28.25,-16.85,27.12,Clear sky,4.88,✅ Safe,2025-08-23 20:02:13
+La Caleta,Spain,28.11667,-16.76667,28.3,Clear sky,1.44,✅ Safe,2025-08-23 20:02:15
+La Graciosa,Spain,29.217,-13.5,22.12,Clear sky,6.9,⚠ Moderate,2025-08-23 20:02:17
+Llanos de Aridane (Los),Spain,28.65,-17.9,23.26,Clear sky,1.24,✅ Safe,2025-08-23 20:02:18
+La Poble de Farnals,Spain,39.583,-1.667,28.56,Clear sky,3.88,✅ Safe,2025-08-23 20:02:20
+Puerto de la Luz/Las Palmas,Spain,28.15,-15.41667,24.16,Few clouds,4.4,✅ Safe,2025-08-23 20:02:23
+Lorbe,Spain,43.38333,-8.3,23.9,Clear sky,3.02,✅ Safe,2025-08-23 20:02:25
+Mombuey,Spain,42.033,-6.333,28.31,Clear sky,4.13,✅ Safe,2025-08-23 20:02:27
+Mozoncillo,Spain,41.15,-4.183,30.13,Clear sky,4.83,✅ Safe,2025-08-23 20:02:28
+Mera-Oleiros,Spain,43.38333,-8.33333,23.38,Clear sky,2.86,✅ Safe,2025-08-23 20:02:30
+Miguel Esteban,Spain,39.517,-3.083,32.64,Clear sky,3.83,✅ Safe,2025-08-23 20:02:32
+Mugia,Spain,43.1,-9.217,20.11,Clear sky,3.5,✅ Safe,2025-08-23 20:02:34
+Magan,Spain,39.95,-3.917,33.62,Clear sky,2.97,✅ Safe,2025-08-23 20:02:35
+Mugardos,Spain,43.467,-8.25,22.97,Clear sky,2.51,✅ Safe,2025-08-23 20:02:37
+Morro Jable,Spain,28.05,-14.36667,22.68,Clear sky,2.43,✅ Safe,2025-08-23 20:02:39
+Mesia,Spain,43.1,-8.267,30.32,Clear sky,2.82,✅ Safe,2025-08-23 20:02:41
+Miramar,Spain,38.95,0.0,27.71,Clear sky,7.3,⚠ Moderate,2025-08-23 20:02:43
+Montefrio,Spain,37.317,-4.017,31.15,Clear sky,5.62,⚠ Moderate,2025-08-23 20:02:45
+"Marin, Pontevedra",Spain,42.3914848,-8.7020824,24.8,Clear sky,2.3,✅ Safe,2025-08-23 20:02:47
+Maracena,Spain,37.2,-3.633,32.82,Few clouds,6.79,⚠ Moderate,2025-08-23 20:02:49
+Muxia,Spain,43.1,-9.21667,20.11,Clear sky,3.5,✅ Safe,2025-08-23 20:02:51
+Ayegui,Spain,42.65,-2.033,26.47,Clear sky,2.07,✅ Safe,2025-08-23 20:02:53
+Noblejas,Spain,39.983,-3.433,31.48,Clear sky,0.92,✅ Safe,2025-08-23 20:02:54
+Coristanco,Spain,43.2,-8.75,28.63,Clear sky,2.46,✅ Safe,2025-08-23 20:02:56
+Niembro,Spain,43.43333,-4.83333,23.89,Clear sky,6.0,⚠ Moderate,2025-08-23 20:02:58
+Santa Olalla,Spain,40.017,-4.433,33.68,Clear sky,2.03,✅ Safe,2025-08-23 20:02:59
+Monserrat,Spain,39.367,-0.6,29.52,Clear sky,7.25,⚠ Moderate,2025-08-23 20:03:01
+Mentrida,Spain,40.233,-4.183,32.8,Clear sky,2.45,✅ Safe,2025-08-23 20:03:03
+Olias del Rey,Spain,39.95,-3.967,33.51,Clear sky,2.97,✅ Safe,2025-08-23 20:03:05
+Mora,Spain,39.667,-3.767,32.65,Clear sky,3.52,✅ Safe,2025-08-23 20:03:07
+Orjiva,Spain,36.9,-3.417,27.37,Broken clouds,3.6,✅ Safe,2025-08-23 20:03:09
+Ovinana,Spain,43.58333,-6.21667,25.13,Clear sky,4.85,✅ Safe,2025-08-23 20:03:11
+Orzola,Spain,29.217,-13.45,22.18,Clear sky,6.99,⚠ Moderate,2025-08-23 20:03:13
+Poris de Abona,Spain,28.18333,-16.45,29.68,Clear sky,8.07,⚠ Moderate,2025-08-23 20:03:14
+Playa San Marcos,Spain,28.38333,-16.71667,29.82,Few clouds,3.09,✅ Safe,2025-08-23 20:03:16
+Pantoja,Spain,40.05,-3.833,33.08,Clear sky,2.79,✅ Safe,2025-08-23 20:03:18
+Pasajes,Spain,43.3254703,-1.9301396,26.41,Clear sky,3.4,✅ Safe,2025-08-23 20:03:19
+Picassent,Spain,39.35,-0.45,30.03,Clear sky,6.47,⚠ Moderate,2025-08-23 20:03:21
+Porto Cristo,Spain,39.53333,3.33333,28.18,Moderate rain,4.86,✅ Safe,2025-08-23 20:03:23
+Pontevedra,Spain,42.8841904,-8.7700609,31.32,Clear sky,3.02,✅ Safe,2025-08-23 20:03:25
+Puerto de Guimar,Spain,28.3,-16.367,28.7,Few clouds,7.6,⚠ Moderate,2025-08-23 20:03:27
+Punta Hidalgo,Spain,28.58333,-16.31667,22.62,Scattered clouds,5.35,⚠ Moderate,2025-08-23 20:03:29
+Polina Jucar,Spain,39.2,-0.367,30.23,Clear sky,6.73,⚠ Moderate,2025-08-23 20:03:31
+Playa Ingles,Spain,27.767,-15.583,26.83,Clear sky,2.84,✅ Safe,2025-08-23 20:03:32
+Palmeira,Spain,42.58333,-8.95,19.76,Few clouds,2.3,✅ Safe,2025-08-23 20:03:34
+Panjon,Spain,42.15,-8.81667,21.77,Clear sky,2.15,✅ Safe,2025-08-23 20:03:36
+Sant Antoni de Portmany,Spain,38.983,1.3,28.37,Clear sky,4.28,✅ Safe,2025-08-23 20:03:38
+Portugalete,Spain,43.3182479,-3.0211969,27.73,Clear sky,3.66,✅ Safe,2025-08-23 20:03:39
+S. Pedro del Pinatar-Lo Pagan,Spain,37.81667,-0.75,28.37,Clear sky,4.78,✅ Safe,2025-08-23 20:03:41
+Puerto Calero,Spain,28.917,-13.7,24.79,Clear sky,6.98,⚠ Moderate,2025-08-23 20:03:43
+Puerto Rosario,Spain,28.5,-13.867,25.71,Scattered clouds,7.1,⚠ Moderate,2025-08-23 20:03:45
+Portosin,Spain,42.767,-8.95,20.56,Scattered clouds,2.06,✅ Safe,2025-08-23 20:03:47
+Puertomarin,Spain,42.8,-7.617,32.15,Clear sky,2.49,✅ Safe,2025-08-23 20:03:49
+Puerto del Carmen,Spain,28.917,-13.667,25.09,Clear sky,7.12,⚠ Moderate,2025-08-23 20:03:51
+Puerto de Vega,Spain,43.567,-6.633,24.2,Clear sky,4.65,✅ Safe,2025-08-23 20:03:53
+Puerto Santiago,Spain,28.23333,-16.85,27.12,Clear sky,4.88,✅ Safe,2025-08-23 20:03:54
+Puerto Naos,Spain,28.6,-17.91667,24.95,Clear sky,1.59,✅ Safe,2025-08-23 20:03:56
+Port de la Selva,Spain,42.35,3.2,27.76,Clear sky,5.7,⚠ Moderate,2025-08-23 20:03:58
+Quismondo,Spain,40.1,-4.317,33.16,Clear sky,1.7,✅ Safe,2025-08-23 20:04:00
+Rajo,Spain,42.4,-8.75,23.16,Clear sky,2.24,✅ Safe,2025-08-23 20:04:02
+Alcala del Rio,Spain,37.517,-5.967,33.81,Clear sky,6.97,⚠ Moderate,2025-08-23 20:04:03
+Renedo de Pielago,Spain,43.3534526,-3.9500105,25.98,Clear sky,4.23,✅ Safe,2025-08-23 20:04:05
+Redes,Spain,43.43333,-8.2,25.93,Clear sky,3.33,✅ Safe,2025-08-23 20:04:06
+Rinlo,Spain,43.56667,-7.1,24.25,Clear sky,3.8,✅ Safe,2025-08-23 20:04:08
+El Rompido,Spain,37.217,-7.117,23.84,Clear sky,4.17,✅ Safe,2025-08-23 20:04:10
+Ferreras,Spain,41.9,-6.183,28.36,Clear sky,3.23,✅ Safe,2025-08-23 20:04:12
+San Ciprian,Spain,43.6938309,-7.4415158,23.34,Clear sky,6.11,⚠ Moderate,2025-08-23 20:04:14
+San Cristobal,Spain,28.1,-15.41667,24.85,Few clouds,4.09,✅ Safe,2025-08-23 20:04:16
+Santa Cruz de Tenerife,Spain,28.4636296,-16.2518467,22.8,Scattered clouds,6.6,⚠ Moderate,2025-08-23 20:04:17
+Sallent de Gallego,Spain,42.767,-0.333,21.99,Clear sky,1.82,✅ Safe,2025-08-23 20:04:19
+Santander,Spain,43.463092,-3.809915,25.2,Clear sky,6.52,⚠ Moderate,2025-08-23 20:04:21
+San Andres,Spain,28.5,-16.18333,23.21,Scattered clouds,6.64,⚠ Moderate,2025-08-23 20:04:23
+Serra,Spain,39.683,-0.433,26.34,Clear sky,5.0,⚠ Moderate,2025-08-23 20:04:24
+Casasimarro,Spain,39.367,-2.033,30.22,Clear sky,3.79,✅ Safe,2025-08-23 20:04:25
+Santa Maria de Corco,Spain,42.0348437,2.3700711,26.23,Clear sky,2.61,✅ Safe,2025-08-23 20:04:30
+Santa Eugenia de Riveira,Spain,42.56667,-8.98333,20.14,Clear sky,2.49,✅ Safe,2025-08-23 20:04:31
+Santany,Spain,39.33333,3.16667,27.19,Clear sky,4.93,✅ Safe,2025-08-23 20:04:33
+San Pedro Ceque,Spain,43.05,-6.067,17.06,Clear sky,2.83,✅ Safe,2025-08-23 20:04:34
+Sancti Petri,Spain,36.38333,-6.21667,23.51,Clear sky,4.83,✅ Safe,2025-08-23 20:04:36
+Sardina,Spain,28.13333,-15.7,25.62,Clear sky,7.1,⚠ Moderate,2025-08-23 20:04:38
+Sumarcarcer,Spain,39.1,0.633,26.5,Clear sky,4.42,✅ Safe,2025-08-23 20:04:40
+Sevilla,Spain,37.35,-6.0,32.93,Clear sky,7.08,⚠ Moderate,2025-08-23 20:04:41
+Teis-Chapela,Spain,42.61667,-8.85,24.85,Clear sky,2.42,✅ Safe,2025-08-23 20:04:43
+Tijarafe,Spain,28.65,-17.95,25.38,Clear sky,1.19,✅ Safe,2025-08-23 20:04:45
+Taliarte - Melenara,Spain,27.98333,-15.36667,25.18,Clear sky,6.39,⚠ Moderate,2025-08-23 20:04:46
+Tarragona,Spain,41.099524,1.205496,28.91,Clear sky,7.49,⚠ Moderate,2025-08-23 20:04:48
+Tabara,Spain,41.817,-5.95,29.12,Clear sky,2.61,✅ Safe,2025-08-23 20:04:50
+Tordoya,Spain,43.1,-8.567,29.03,Clear sky,2.69,✅ Safe,2025-08-23 20:04:52
+Torre Horadada,Spain,37.867,-0.75,28.54,Clear sky,4.8,✅ Safe,2025-08-23 20:04:53
+Real de Montroy,Spain,39.333,-0.6,30.16,Clear sky,7.34,⚠ Moderate,2025-08-23 20:04:55
+Toro,Spain,41.51667,-5.4,30.16,Clear sky,2.54,✅ Safe,2025-08-23 20:04:57
+Tornavacas,Spain,40.25,-5.683,28.94,Clear sky,3.92,✅ Safe,2025-08-23 20:04:59
+Tazones,Spain,43.55,-5.4,24.57,Clear sky,4.82,✅ Safe,2025-08-23 20:05:01
+La Atunara,Spain,36.18333,-5.33333,23.65,Scattered clouds,5.29,⚠ Moderate,2025-08-23 20:05:03
+Llauri,Spain,39.15,-0.333,30.06,Clear sky,6.48,⚠ Moderate,2025-08-23 20:05:04
+Villajuan,Spain,42.58333,-8.78333,28.52,Clear sky,2.79,✅ Safe,2025-08-23 20:05:06
+Villanueva,Spain,42.56667,-8.83333,24.7,Clear sky,2.52,✅ Safe,2025-08-23 20:05:07
+Valle Guerra,Spain,28.53333,-16.4,22.24,Scattered clouds,5.44,⚠ Moderate,2025-08-23 20:05:09
+Vigo,Spain,42.2405989,-8.7207268,22.45,Clear sky,2.43,✅ Safe,2025-08-23 20:05:11
+Viavelez,Spain,43.56667,-6.83333,24.38,Clear sky,4.83,✅ Safe,2025-08-23 20:05:13
+Valera de Abajo,Spain,39.767,-2.15,29.83,Clear sky,4.14,✅ Safe,2025-08-23 20:05:14
+Vimianzo,Spain,43.117,-9.033,25.41,Clear sky,2.03,✅ Safe,2025-08-23 20:05:16
+Pontecesures,Spain,42.7,-8.63333,32.31,Clear sky,3.16,✅ Safe,2025-08-23 20:05:18
